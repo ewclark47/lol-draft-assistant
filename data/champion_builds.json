@@ -1,0 +1,340 @@
+{
+  "_comment": "Curated baseline builds (patch 26.17 snapshot) for a starter set of popular/meta-relevant champions across all roles. Item names can shift when Riot reworks the item system, so treat 'core_build' as the shape of the build (damage -> defense -> utility spike) more than gospel, and cross-check in client. Champions not listed here fall back to a generic class-based template (see build_advisor.py) plus live situational adjustments, which work for any champion.",
+  "Nasus": {
+    "starting_items": ["Doran's Blade", "2x Health Potion"],
+    "core_build": ["Trinity Force", "Titanic Hydra", "Sterak's Gage"],
+    "boots": {"default": "Plated Steelcaps", "vs_ap_heavy": "Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy has heavy crit/on-hit", "item": "Randuin's Omen"},
+      {"condition": "enemy AP poke/burst heavy", "item": "Force of Nature"},
+      {"condition": "you're the primary carry and fed", "item": "Guardian Angel"}
+    ],
+    "runes": {"primary_tree": "Resolve", "keystone": "Grasp of the Undying", "primary_runes": ["Demolish", "Second Wind", "Overgrowth"], "secondary_tree": "Precision", "secondary_runes": ["Triumph", "Legend: Tenacity"]},
+    "skill_order": "Q (Siphoning Strike) max first for stacking priority, E (Wither) second, W last, R whenever available",
+    "summoner_spells": ["Flash", "Teleport"]
+  },
+  "Malphite": {
+    "starting_items": ["Doran's Shield", "1x Health Potion"],
+    "core_build": ["Sunfire Aegis", "Thornmail", "Jak'Sho, The Protean"],
+    "boots": {"default": "Plated Steelcaps", "vs_ap_heavy": "Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy AP heavy", "item": "Force of Nature instead of Thornmail"},
+      {"condition": "enemy has a fed hyper carry ADC", "item": "Randuin's Omen"}
+    ],
+    "runes": {"primary_tree": "Resolve", "keystone": "Aftershock", "primary_runes": ["Shield Bash", "Bone Plating", "Unflinching"], "secondary_tree": "Precision", "secondary_runes": ["Triumph", "Legend: Alacrity"]},
+    "skill_order": "Q max first, E second, W last, R whenever available",
+    "summoner_spells": ["Flash", "Teleport"]
+  },
+  "Irelia": {
+    "starting_items": ["Doran's Blade", "2x Health Potion"],
+    "core_build": ["Trinity Force", "Sundered Sky", "Sterak's Gage"],
+    "boots": {"default": "Ionian Boots of Lucidity", "vs_ad_heavy": "Plated Steelcaps"},
+    "situational": [
+      {"condition": "enemy AP heavy", "item": "Maw of Malmortius"},
+      {"condition": "need to shred a stacked tank", "item": "Black Cleaver"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Conqueror", "primary_runes": ["Triumph", "Legend: Alacrity", "Last Stand"], "secondary_tree": "Resolve", "secondary_runes": ["Bone Plating", "Unflinching"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Teleport"]
+  },
+  "Darius": {
+    "starting_items": ["Doran's Blade", "2x Health Potion"],
+    "core_build": ["Stridebreaker", "Black Cleaver", "Death's Dance"],
+    "boots": {"default": "Plated Steelcaps", "vs_ap_heavy": "Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy has heavy sustain/healing", "item": "swap a component toward Grievous Wounds via Executioner's Calling path"},
+      {"condition": "you're fed and need to close games faster", "item": "Sterak's Gage"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Conqueror", "primary_runes": ["Triumph", "Legend: Alacrity", "Last Stand"], "secondary_tree": "Resolve", "secondary_runes": ["Bone Plating", "Overgrowth"]},
+    "skill_order": "Q max first, E second, W last, R whenever available",
+    "summoner_spells": ["Flash", "Ghost"]
+  },
+  "Mordekaiser": {
+    "starting_items": ["Doran's Ring", "2x Health Potion"],
+    "core_build": ["Liandry's Torment", "Rylai's Crystal Scepter", "Spirit Visage"],
+    "boots": {"default": "Mercury's Treads", "vs_ad_heavy": "Plated Steelcaps"},
+    "situational": [
+      {"condition": "need more burst/kill pressure", "item": "Cryptbloom"},
+      {"condition": "enemy heavy CC", "item": "prioritize Mercury's Treads and Tenacity runes"}
+    ],
+    "runes": {"primary_tree": "Resolve", "keystone": "Grasp of the Undying", "primary_runes": ["Demolish", "Second Wind", "Revitalize"], "secondary_tree": "Precision", "secondary_runes": ["Presence of Mind", "Legend: Tenacity"]},
+    "skill_order": "Q max first, E second, W last, R whenever available",
+    "summoner_spells": ["Flash", "Teleport"]
+  },
+  "Sett": {
+    "starting_items": ["Doran's Blade", "2x Health Potion"],
+    "core_build": ["Stridebreaker", "Sundered Sky", "Sterak's Gage"],
+    "boots": {"default": "Plated Steelcaps", "vs_ap_heavy": "Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy has heavy healing", "item": "Serylda's Grudge or an anti-heal component"},
+      {"condition": "enemy AP burst heavy", "item": "Maw of Malmortius"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Conqueror", "primary_runes": ["Triumph", "Legend: Alacrity", "Last Stand"], "secondary_tree": "Resolve", "secondary_runes": ["Bone Plating", "Unflinching"]},
+    "skill_order": "W max first, Q second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Teleport"]
+  },
+  "Lee Sin": {
+    "starting_items": ["Jungle Item (Gustwalker/Scorchclaw enchant)", "2x Health Potion"],
+    "core_build": ["Goredrinker or Trinity Force", "Black Cleaver", "Sterak's Gage"],
+    "boots": {"default": "Plated Steelcaps", "vs_ap_heavy": "Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy AP heavy", "item": "Maw of Malmortius"},
+      {"condition": "need to peel/protect a fed teammate", "item": "consider a defensive item earlier"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Conqueror", "primary_runes": ["Triumph", "Legend: Alacrity", "Last Stand"], "secondary_tree": "Resolve", "secondary_runes": ["Bone Plating", "Unflinching"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Smite"]
+  },
+  "Briar": {
+    "starting_items": ["Jungle Item", "2x Health Potion"],
+    "core_build": ["Eclipse or Goredrinker", "Sundered Sky", "Sterak's Gage"],
+    "boots": {"default": "Plated Steelcaps", "vs_ap_heavy": "Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy heavy CC that shuts down your frenzy", "item": "Quicksilver Sash-style cleanse item"},
+      {"condition": "enemy AP heavy", "item": "Maw of Malmortius"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Conqueror", "primary_runes": ["Triumph", "Legend: Alacrity", "Last Stand"], "secondary_tree": "Resolve", "secondary_runes": ["Bone Plating", "Unflinching"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Smite"]
+  },
+  "Graves": {
+    "starting_items": ["Jungle Item", "2x Health Potion"],
+    "core_build": ["Eclipse", "Kraken Slayer or Navori Quickblades", "Serylda's Grudge"],
+    "boots": {"default": "Plated Steelcaps or Berserker's Greaves", "vs_ap_heavy": "Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy stacking armor", "item": "Lord Dominik's Regards"},
+      {"condition": "enemy AP heavy", "item": "Guardian Angel earlier"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Press the Attack", "primary_runes": ["Triumph", "Legend: Alacrity", "Coup de Grace"], "secondary_tree": "Domination", "secondary_runes": ["Sudden Impact", "Ravenous Hunter"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Smite"]
+  },
+  "Viego": {
+    "starting_items": ["Jungle Item", "2x Health Potion"],
+    "core_build": ["Eclipse", "Profane Hydra", "Sterak's Gage"],
+    "boots": {"default": "Plated Steelcaps", "vs_ap_heavy": "Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy AP burst heavy", "item": "Maw of Malmortius"},
+      {"condition": "need waveclear/objective damage", "item": "Black Cleaver"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Conqueror", "primary_runes": ["Triumph", "Legend: Alacrity", "Last Stand"], "secondary_tree": "Resolve", "secondary_runes": ["Bone Plating", "Unflinching"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Smite"]
+  },
+  "Rammus": {
+    "starting_items": ["Jungle Item", "2x Health Potion"],
+    "core_build": ["Sunfire Aegis", "Thornmail", "Frozen Heart"],
+    "boots": {"default": "Plated Steelcaps", "vs_ap_heavy": "Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy AP heavy instead of AD", "item": "swap Thornmail for Force of Nature"},
+      {"condition": "enemy has a fed hyper carry", "item": "Randuin's Omen"}
+    ],
+    "runes": {"primary_tree": "Resolve", "keystone": "Aftershock", "primary_runes": ["Shield Bash", "Bone Plating", "Unflinching"], "secondary_tree": "Precision", "secondary_runes": ["Triumph", "Legend: Tenacity"]},
+    "skill_order": "W max first, Q second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Smite"]
+  },
+  "Yasuo": {
+    "starting_items": ["Doran's Blade", "2x Health Potion"],
+    "core_build": ["Kraken Slayer or Immortal Shieldbow", "Infinity Edge", "Bloodthirster"],
+    "boots": {"default": "Ionian Boots of Lucidity"},
+    "situational": [
+      {"condition": "enemy AP heavy", "item": "Maw of Malmortius earlier"},
+      {"condition": "enemy stacking armor", "item": "Wit's End or Mortal Reminder"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Lethal Tempo", "primary_runes": ["Triumph", "Legend: Alacrity", "Coup de Grace"], "secondary_tree": "Resolve", "secondary_runes": ["Second Wind", "Unflinching"]},
+    "skill_order": "Q max first, E second, W last, R whenever available",
+    "summoner_spells": ["Flash", "Ignite"]
+  },
+  "Malzahar": {
+    "starting_items": ["Doran's Ring", "2x Health Potion"],
+    "core_build": ["Liandry's Torment", "Rylai's Crystal Scepter", "Void Staff"],
+    "boots": {"default": "Sorcerer's Shoes", "vs_heavy_cc": "Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy building heavy MR", "item": "Void Staff earlier"},
+      {"condition": "need survivability vs dive", "item": "Zhonya's Hourglass"}
+    ],
+    "runes": {"primary_tree": "Sorcery", "keystone": "Arcane Comet", "primary_runes": ["Manaflow Band", "Transcendence", "Scorch"], "secondary_tree": "Resolve", "secondary_runes": ["Second Wind", "Revitalize"]},
+    "skill_order": "E max first (Malefic Visions), Q second, W last, R on cooldown for picks",
+    "summoner_spells": ["Flash", "Ignite"]
+  },
+  "Xerath": {
+    "starting_items": ["Doran's Ring", "2x Health Potion"],
+    "core_build": ["Luden's Companion", "Shadowflame", "Rabadon's Deathcap"],
+    "boots": {"default": "Sorcerer's Shoes"},
+    "situational": [
+      {"condition": "enemy dive-heavy on you", "item": "Zhonya's Hourglass"},
+      {"condition": "enemy stacking MR", "item": "Void Staff"}
+    ],
+    "runes": {"primary_tree": "Sorcery", "keystone": "Arcane Comet", "primary_runes": ["Manaflow Band", "Transcendence", "Scorch"], "secondary_tree": "Precision", "secondary_runes": ["Presence of Mind", "Coup de Grace"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Ignite"]
+  },
+  "Viktor": {
+    "starting_items": ["Doran's Ring", "2x Health Potion"],
+    "core_build": ["Liandry's Torment", "Shadowflame", "Rabadon's Deathcap"],
+    "boots": {"default": "Sorcerer's Shoes"},
+    "situational": [
+      {"condition": "enemy dive-heavy", "item": "Zhonya's Hourglass"},
+      {"condition": "enemy stacking MR", "item": "Void Staff"}
+    ],
+    "runes": {"primary_tree": "Sorcery", "keystone": "Arcane Comet", "primary_runes": ["Manaflow Band", "Transcendence", "Scorch"], "secondary_tree": "Domination", "secondary_runes": ["Sudden Impact", "Eyeball Collection"]},
+    "skill_order": "E max first, Q second, W last, R whenever available",
+    "summoner_spells": ["Flash", "Ignite"]
+  },
+  "Ahri": {
+    "starting_items": ["Doran's Ring", "2x Health Potion"],
+    "core_build": ["Luden's Companion", "Shadowflame", "Rabadon's Deathcap"],
+    "boots": {"default": "Sorcerer's Shoes"},
+    "situational": [
+      {"condition": "enemy dive-heavy", "item": "Zhonya's Hourglass"},
+      {"condition": "enemy stacking MR", "item": "Void Staff"}
+    ],
+    "runes": {"primary_tree": "Sorcery", "keystone": "Arcane Comet", "primary_runes": ["Manaflow Band", "Transcendence", "Scorch"], "secondary_tree": "Precision", "secondary_runes": ["Presence of Mind", "Coup de Grace"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Ignite"]
+  },
+  "Zed": {
+    "starting_items": ["Long Sword", "3x Health Potion"],
+    "core_build": ["Eclipse", "Serylda's Grudge", "Edge of Night"],
+    "boots": {"default": "Ionian Boots of Lucidity"},
+    "situational": [
+      {"condition": "enemy stacking armor", "item": "Lord Dominik's Regards"},
+      {"condition": "enemy has a hard-lockdown target on you", "item": "Edge of Night earlier"}
+    ],
+    "runes": {"primary_tree": "Domination", "keystone": "Electrocute", "primary_runes": ["Sudden Impact", "Eyeball Collection", "Ravenous Hunter"], "secondary_tree": "Precision", "secondary_runes": ["Triumph", "Legend: Alacrity"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Ignite"]
+  },
+  "Jinx": {
+    "starting_items": ["Doran's Blade", "1x Health Potion"],
+    "core_build": ["Kraken Slayer", "Infinity Edge", "Bloodthirster"],
+    "boots": {"default": "Berserker's Greaves"},
+    "situational": [
+      {"condition": "enemy stacking armor", "item": "Lord Dominik's Regards"},
+      {"condition": "enemy heavy dive/burst on you", "item": "Guardian Angel"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Lethal Tempo", "primary_runes": ["Presence of Mind", "Legend: Alacrity", "Coup de Grace"], "secondary_tree": "Resolve", "secondary_runes": ["Second Wind", "Unflinching"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Heal"]
+  },
+  "Ezreal": {
+    "starting_items": ["Doran's Blade", "2x Health Potion"],
+    "core_build": ["Manamune", "Essence Reaver", "Navori Quickblades"],
+    "boots": {"default": "Berserker's Greaves"},
+    "situational": [
+      {"condition": "enemy AP heavy", "item": "Guardian Angel earlier"},
+      {"condition": "enemy stacking armor", "item": "Lord Dominik's Regards"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Press the Attack", "primary_runes": ["Presence of Mind", "Legend: Alacrity", "Coup de Grace"], "secondary_tree": "Sorcery", "secondary_runes": ["Manaflow Band", "Gathering Storm"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Heal"]
+  },
+  "Kai'Sa": {
+    "starting_items": ["Doran's Blade", "1x Health Potion"],
+    "core_build": ["Manamune or Immortal Shieldbow", "Rapid Firecannon or Navori Quickblades", "Guinsoo's Rageblade"],
+    "boots": {"default": "Berserker's Greaves"},
+    "situational": [
+      {"condition": "enemy stacking armor", "item": "Lord Dominik's Regards"},
+      {"condition": "enemy heavy dive/burst", "item": "Guardian Angel"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Lethal Tempo", "primary_runes": ["Presence of Mind", "Legend: Alacrity", "Coup de Grace"], "secondary_tree": "Domination", "secondary_runes": ["Taste of Blood", "Ravenous Hunter"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Heal"]
+  },
+  "Caitlyn": {
+    "starting_items": ["Doran's Blade", "1x Health Potion"],
+    "core_build": ["Kraken Slayer", "Infinity Edge", "Lord Dominik's Regards"],
+    "boots": {"default": "Berserker's Greaves"},
+    "situational": [
+      {"condition": "enemy heavy dive/burst", "item": "Guardian Angel"},
+      {"condition": "enemy healing-heavy", "item": "consider Mortal Reminder over LDR"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Lethal Tempo", "primary_runes": ["Presence of Mind", "Legend: Alacrity", "Coup de Grace"], "secondary_tree": "Domination", "secondary_runes": ["Taste of Blood", "Eyeball Collection"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Heal"]
+  },
+  "Lucian": {
+    "starting_items": ["Doran's Blade", "2x Health Potion"],
+    "core_build": ["Essence Reaver", "Navori Quickblades", "Infinity Edge"],
+    "boots": {"default": "Berserker's Greaves"},
+    "situational": [
+      {"condition": "enemy stacking armor", "item": "Lord Dominik's Regards"},
+      {"condition": "enemy heavy dive/burst", "item": "Guardian Angel"}
+    ],
+    "runes": {"primary_tree": "Precision", "keystone": "Press the Attack", "primary_runes": ["Presence of Mind", "Legend: Alacrity", "Coup de Grace"], "secondary_tree": "Domination", "secondary_runes": ["Taste of Blood", "Ravenous Hunter"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Heal"]
+  },
+  "Seraphine": {
+    "starting_items": ["Spellthief's Edge component", "2x Health Potion"],
+    "core_build": ["Moonstone Renewer", "Staff of Flowing Water", "Redemption"],
+    "boots": {"default": "Ionian Boots of Lucidity or Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy heavy engage/dive on carries", "item": "Zeke's Convergence"},
+      {"condition": "need more raw poke", "item": "Shadowflame instead of Redemption"}
+    ],
+    "runes": {"primary_tree": "Sorcery", "keystone": "Summon Aery", "primary_runes": ["Manaflow Band", "Transcendence", "Gathering Storm"], "secondary_tree": "Inspiration", "secondary_runes": ["Magical Footwear", "Cosmic Insight"]},
+    "skill_order": "W max first, Q second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Exhaust"]
+  },
+  "Morgana": {
+    "starting_items": ["Spellthief's Edge component", "2x Health Potion"],
+    "core_build": ["Locket of the Iron Solari", "Ardent Censer or Staff of Flowing Water", "Zeke's Convergence"],
+    "boots": {"default": "Ionian Boots of Lucidity or Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy has a fed melee diver", "item": "Zhonya's Hourglass"},
+      {"condition": "enemy poke-heavy", "item": "consider Redemption"}
+    ],
+    "runes": {"primary_tree": "Sorcery", "keystone": "Summon Aery", "primary_runes": ["Manaflow Band", "Transcendence", "Scorch"], "secondary_tree": "Resolve", "secondary_runes": ["Font of Life", "Revitalize"]},
+    "skill_order": "Q max first, E second, W last, R whenever available",
+    "summoner_spells": ["Flash", "Exhaust"]
+  },
+  "Thresh": {
+    "starting_items": ["Spellthief's Edge component", "2x Health Potion"],
+    "core_build": ["Locket of the Iron Solari", "Knight's Vow", "Zeke's Convergence"],
+    "boots": {"default": "Plated Steelcaps or Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy heavy poke", "item": "consider Redemption"},
+      {"condition": "enemy AP heavy", "item": "prioritize Mercury's Treads"}
+    ],
+    "runes": {"primary_tree": "Resolve", "keystone": "Aftershock", "primary_runes": ["Shield Bash", "Bone Plating", "Unflinching"], "secondary_tree": "Inspiration", "secondary_runes": ["Magical Footwear", "Cosmic Insight"]},
+    "skill_order": "E max first (Flay), Q second, W last, R whenever available",
+    "summoner_spells": ["Flash", "Ignite"]
+  },
+  "Nautilus": {
+    "starting_items": ["Spellthief's Edge component", "2x Health Potion"],
+    "core_build": ["Locket of the Iron Solari", "Sunfire Aegis", "Zeke's Convergence"],
+    "boots": {"default": "Plated Steelcaps or Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy AP heavy", "item": "prioritize Mercury's Treads and Force of Nature"},
+      {"condition": "enemy has a fed hyper carry", "item": "Randuin's Omen"}
+    ],
+    "runes": {"primary_tree": "Resolve", "keystone": "Aftershock", "primary_runes": ["Shield Bash", "Bone Plating", "Unflinching"], "secondary_tree": "Inspiration", "secondary_runes": ["Magical Footwear", "Cosmic Insight"]},
+    "skill_order": "Q max first, W second, E last, R whenever available",
+    "summoner_spells": ["Flash", "Ignite"]
+  },
+  "Leona": {
+    "starting_items": ["Spellthief's Edge component", "2x Health Potion"],
+    "core_build": ["Locket of the Iron Solari", "Sunfire Aegis", "Zeke's Convergence"],
+    "boots": {"default": "Plated Steelcaps or Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy AP heavy", "item": "prioritize Mercury's Treads and Force of Nature"},
+      {"condition": "enemy has a fed hyper carry", "item": "Randuin's Omen"}
+    ],
+    "runes": {"primary_tree": "Resolve", "keystone": "Aftershock", "primary_runes": ["Shield Bash", "Bone Plating", "Revitalize"], "secondary_tree": "Inspiration", "secondary_runes": ["Magical Footwear", "Cosmic Insight"]},
+    "skill_order": "Q max first, E second, W last, R whenever available",
+    "summoner_spells": ["Flash", "Ignite"]
+  },
+  "Nami": {
+    "starting_items": ["Spellthief's Edge component", "2x Health Potion"],
+    "core_build": ["Moonstone Renewer", "Staff of Flowing Water", "Redemption"],
+    "boots": {"default": "Ionian Boots of Lucidity or Mercury's Treads"},
+    "situational": [
+      {"condition": "enemy heavy engage/dive", "item": "Zeke's Convergence"},
+      {"condition": "enemy AP heavy", "item": "prioritize Mercury's Treads"}
+    ],
+    "runes": {"primary_tree": "Sorcery", "keystone": "Summon Aery", "primary_runes": ["Manaflow Band", "Transcendence", "Gathering Storm"], "secondary_tree": "Resolve", "secondary_runes": ["Font of Life", "Revitalize"]},
+    "skill_order": "W max first, E second, Q last, R whenever available",
+    "summoner_spells": ["Flash", "Exhaust"]
+  }
+}

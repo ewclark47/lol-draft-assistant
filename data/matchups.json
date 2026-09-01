@@ -1,0 +1,38 @@
+{
+  "_comment": "Curated lane counters and team synergy combos. These are drawn from long-standing champion kit interactions (not patch-specific numbers), so they stay useful across patches. This is a STARTER set focused on common/meta-relevant champions - it is intentionally not exhaustive. Extend it over time using the same schema. 'counter' means the 'counter' champion tends to beat 'champion' in a direct lane matchup at the given role.",
+  "counters": [
+    {"champion": "Darius", "counter": "Vayne", "role": "top", "note": "Vayne kites Darius's short range and out-scales him completely; Darius has no way to lock her down before falling off."},
+    {"champion": "Darius", "counter": "Quinn", "role": "top", "note": "Ranged harass and Vault (E) blind keep Darius from ever stacking Hemorrhage safely."},
+    {"champion": "Renekton", "counter": "Vayne", "role": "top", "note": "Same story as most short-range bullies - Vayne survives the early aggression window and takes over later."},
+    {"champion": "Nasus", "counter": "Renekton", "role": "top", "note": "Renekton's early burst punishes Nasus hard before Wither/farm-scaling comes online; Nasus needs to survive to ~20 min to matter."},
+    {"champion": "Nasus", "counter": "Kled", "role": "top", "note": "Constant early all-ins deny Nasus safe Siphoning Strike stacking."},
+    {"champion": "Yasuo", "counter": "Malphite", "role": "mid", "note": "Malphite's armor and reliable engage neutralize Yasuo's auto-attack reliance and windwall counterplay is limited once he's behind."},
+    {"champion": "Zed", "counter": "Malzahar", "role": "mid", "note": "Malzahar's suppression ult shuts down Zed's all-in completely and his shield blocks the killing blow follow-up."},
+    {"champion": "Katarina", "counter": "Malzahar", "role": "mid", "note": "Suppression interrupts Death Lotus and Katarina has no way to reposition out of it."},
+    {"champion": "Yone", "counter": "Malphite", "role": "mid", "note": "Same logic as Yasuo - armor plus a reliable knock-up beats auto-attack-reliant duelists."},
+    {"champion": "Fizz", "counter": "Lissandra", "role": "mid", "note": "Lissandra's root shuts down Fizz's dive window and Playful/Trickster doesn't save him from a locked-down stun."},
+    {"champion": "Vayne", "counter": "Rammus", "role": "top", "note": "Rammus provokes onto her and armor-stacks; true damage matters less when he can just taunt-lock her in melee range."},
+    {"champion": "Jax", "counter": "Kennen", "role": "top", "note": "Kennen kites and stuns from range, denying the melee trade window Jax needs to win with Counter Strike."},
+    {"champion": "Riven", "counter": "Malphite", "role": "top", "note": "Armor plus a hard knock-up interrupt punishes Riven's all-in-heavy kit."},
+    {"champion": "Lee Sin", "counter": "Rammus", "role": "jungle", "note": "Powerball engage beats Lee Sin's early skirmish pattern and armor scaling counters his auto-reliant damage."},
+    {"champion": "Kha'Zix", "counter": "Rammus", "role": "jungle", "note": "Same idea - armor stacking hard-counters an auto/attack-speed reliant assassin."},
+    {"champion": "Graves", "counter": "Bel'Veth", "role": "jungle", "note": "Bel'Veth's true damage and mobility let her skirmish and duel through Graves's burst window."},
+    {"champion": "Draven", "counter": "Caitlyn", "role": "adc", "note": "Caitlyn's range keeps Draven from ever getting in axe-catching auto range safely."},
+    {"champion": "Kai'Sa", "counter": "Draven", "role": "adc", "note": "Draven's early lane pressure punishes Kai'Sa's weak laning phase before she scales."},
+    {"champion": "Teemo", "counter": "Renekton", "role": "top", "note": "Blind on a ranged kit denies melee all-in champions their entire damage pattern."},
+    {"champion": "Illaoi", "counter": "Vladimir", "role": "top", "note": "Vladimir's sustain and pool escape neutralize Illaoi's all-in tentacle burst; she struggles to actually kill him."}
+  ],
+  "synergies": [
+    {"champions": ["Malphite", "Yasuo"], "note": "Unstoppable Force into Last Breath is the classic engage-into-AoE-ult wombo combo."},
+    {"champions": ["Orianna", "Malphite"], "note": "Any hard knock-up chains into Shockwave for a team-wide follow-up ult."},
+    {"champions": ["Amumu", "Miss Fortune"], "note": "Curse of the Sad Mummy locks a group in place for a guaranteed Bullet Time."},
+    {"champions": ["Rakan", "Xayah"], "note": "Kit-designed duo - Rakan's engage/shield chains directly into Xayah's root and feather payoff."},
+    {"champions": ["Yuumi", "Kai'Sa"], "note": "Yuumi attaches to a single strong carry and both scale together into a hard-to-punish late game."},
+    {"champions": ["Leona", "Jinx"], "note": "Leona's chain-CC engage buys time for a hyper carry ADC to reposition and clean up."},
+    {"champions": ["Nami", "Yasuo"], "note": "Tidal Wave knock-up sets up a second knock-up for Yasuo's ult follow-up."},
+    {"champions": ["Renata Glasc", "Any teamfight comp"], "note": "Berserk can flip a losing fight instantly by forcing the enemy carry to fight for you."},
+    {"champions": ["Zilean", "Hyper carry ADC"], "note": "Revive and double-haste keep a fed carry alive through burst windows and reset cooldowns for the next fight."},
+    {"champions": ["Nautilus", "Miss Fortune"], "note": "A hooked and rooted target dies instantly to a point-blank Bullet Time."},
+    {"champions": ["Sejuani", "Any AoE ult"], "note": "Glacial Prison chills and stuns a clumped group, opening the door for a follow-up AoE ultimate."}
+  ]
+}

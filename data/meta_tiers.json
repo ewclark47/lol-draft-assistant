@@ -1,0 +1,34 @@
+{
+  "_comment": "Snapshot of standout picks per role, patch 26.17 (Aug 2026), Emerald+ ranked solo/duo trends. This goes stale every patch - it's used as a small scoring nudge, not a hard rule. Update by asking Claude to refresh it, or edit by hand from a tier-list site. Tiers: S = standout, A = strong, avoid = notably weak/nerfed right now.",
+  "patch": "26.17",
+  "top": {
+    "S": ["Nasus", "Malphite"],
+    "A": ["Irelia", "Darius", "Mordekaiser", "Sett", "Aatrox", "Garen", "Yone"],
+    "avoid": []
+  },
+  "jungle": {
+    "S": ["Lee Sin", "Briar"],
+    "A": ["Graves", "Viego", "Kayn", "Rammus", "Nautilus"],
+    "avoid": ["Nocturne"]
+  },
+  "mid": {
+    "S": ["Yasuo", "Malzahar"],
+    "A": ["Xerath", "Viktor", "Ahri", "Zed", "Katarina", "Sylas", "Fizz", "Syndra", "Akali"],
+    "avoid": ["Smolder"]
+  },
+  "adc": {
+    "S": ["Jinx", "Ezreal", "Kai'Sa", "Caitlyn", "Jhin"],
+    "A": ["Yunara", "Lucian", "Ashe", "Tristana"],
+    "avoid": ["Aurelion Sol"]
+  },
+  "support": {
+    "S": ["Seraphine", "Morgana"],
+    "A": ["Thresh", "Nautilus", "Ahri", "Lulu", "Nami", "Brand", "Leona", "Pyke"],
+    "avoid": ["Fiddlesticks"]
+  },
+  "notable_changes_26_17": {
+    "buffed": ["Aurelion Sol (mid)", "Irelia", "Qiyana", "Yasuo", "Yone"],
+    "nerfed": ["Nasus (top)", "Vayne (top)"],
+    "watch": ["Xerath (overperforming mid)", "Nocturne (jungle, hit this patch)", "Graves (jungle, hit this patch)"]
+  }
+}
